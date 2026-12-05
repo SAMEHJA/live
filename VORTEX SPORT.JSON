@@ -54,6 +54,24 @@
     "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
   },
   {
+"id": "alfajr_5",
+    "name": "ALFAJR 5",
+    "url": "http://217.60.253.40:8080/hls/1ebaf6ebc54dbb88875128adde82f470/120650_8904.ts",
+    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
+  },
+  {
+"id": "alfajr_3",
+    "name": "ALFAJR 3",
+    "url": "http://217.60.253.40:8080/hls/da476d57b3489fd623dc140098a264f8/120652_7401.ts",
+    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
+  },
+  {
+"id": "alfajr_4",
+    "name": "ALFAJR 4",
+    "url": "http://217.60.253.40:8080/hls/6ac7acb877b98a6456224182c3533504/120651_8895.ts",
+    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
+  },
+  {
     "id": "dazn_1",
     "name": "DAZN 1",
     "url": "http://ar2x26.nanoearab.com/live/707_.m3u8",
