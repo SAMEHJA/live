@@ -3,6 +3,38 @@
   "category": "Live TV",
   "channels": [
     {
+          "channel_name": "عيلة 5 نجوم",
+      "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210122"
+    },
+    {
+          "channel_name": "عيلة 6 نجوم",
+      "stream_url": "http://mag.diamondtv.top/live/pG9TMenC/bFA58Gh/210123.m3u8"
+    },
+    {
+          "channel_name": "الخربة",
+      "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210130"
+    },
+    {
+          "channel_name": "وادي الذئاب",
+      "stream_url": "http://a.norzro.cfd/8667593288/2505245402/834397"
+    },
+    {
+          "channel_name": "المؤسس عثمان",
+      "stream_url": "http://a.norzro.cfd/8667593288/2505245402/834398"
+    },
+    {
+          "channel_name": "الحفرة",
+      "stream_url": "http://a.norzro.cfd/8667593288/2505245402/834396"
+    },
+    {
+          "channel_name": "مسلسلات سورية",
+      "stream_url": "http://a.norzro.cfd/8667593288/2505245402/834394"
+    },
+    {
+          "channel_name": "حريم السلطان",
+      "stream_url": "http://a.norzro.cfd/8667593288/2505245402/834399"
+    },
+    {
       "channel_name": "مسرح مصر",
       "stream_url": "http://a.norzro.cfd/8667593288/2505245402/662044"
     },
