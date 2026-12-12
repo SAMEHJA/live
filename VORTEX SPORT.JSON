@@ -1,74 +1,92 @@
 [
   {
+    "id": "bein_sport_1",
+    "name": "BEIN SPORT 1",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/275074.m3u8",
+    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
+  },
+  {
+    "id": "bein_sport_2",
+    "name": "BEIN SPORT 2",
+    "url": "dana4kpro.com:8080/live/HassanJari/95f8d3d57/275073.m3u8",
+    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
+  },
+  {
+    "id": "bein_sport_3",
+    "name": "BEIN SPORT 3",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/275072.m3u8",
+    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
+  },
+  {
+    "id": "bein_sport_4",
+    "name": "BEIN SPORT 4",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/275071.m3u8",
+    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
+  },
+  {
+    "id": "bein_sport_5",
+    "name": "BEIN SPORT 5",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/275070.m3u8",
+    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
+  },
+  {
+    "id": "bein_sport_6",
+    "name": "BEIN SPORT 6",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/275069.m3u8",
+    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
+  },
+  {
+    "id": "bein_sport_7",
+    "name": "BEIN SPORT 7",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/275068.m3u8",
+    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
+  },
+  {
     "id": "alfajr_1",
-    "name": "الفجر 1",
-    "url": "http://thenogen.com/live/fadl4262/01149433416/1114.m3u8",
+    "name": "ALFAJR 1",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/260567.m3u8",
     "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
   },
   {
     "id": "alfajr_2",
-    "name": "الفجر 2",
-    "url": "http://thenogen.com/live/fadl4262/01149433416/1113.m3u8",
+    "name": "ALFAJR 2",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/260565.m3u8",
     "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
   },
   {
-    "id": "alfajr_3",
-    "name": "الفجر 3",
-    "url": "http://217.60.253.40:8080/hls/4067d03f073c5c86e899c7d7fec87a81/120652_2724.ts",
+"id": "alfajr_3",
+    "name": "ALFAJR 3",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/260563.m3u8",
     "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
   },
   {
-    "id": "alfajr_4",
-    "name": "الفجر 4",
-    "url": "http://217.60.253.40:8080/hls/e9c7ac0f11eb86589eb64d388493153e/120651_425.ts",
+"id": "alfajr_4",
+    "name": "ALFAJR 4",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/260561.m3u8",
     "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
   },
   {
-    "id": "alfajr_sport_5",
-    "name": "الفجر 5",
-    "url": "http://217.60.253.40:8080/hls/c218f78e4895017b2c5b7c1ffa5cd4f6/120650_475.ts",
+"id": "alfajr_5",
+    "name": "ALFAJR 5",
+    "url": "http://dana4kpro.com:8080/live/HassanJari/95f8d3d57/260559.m3u8",
     "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
   },
   {
-    "id": "arena_sport_4",
-    "name": "ARENA SPORT 4",
-    "url": "http://goldenpro.xyz:80/live/737918165295408/FU71M31M8C71/1059782.m3u8",
+    "id": "dazn_1",
+    "name": "DAZN 1",
+    "url": "http://ar2x26.nanoearab.com/live/707_.m3u8",
     "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
   },
   {
-    "id": "arena_sport_5",
-    "name": "ARENA SPORT 5",
-    "url": "http://goldenpro.xyz:80/live/737918165295408/FU71M31M8C71/1059876.m3u8",
+    "id": "dazn_2",
+    "name": "DAZN 2",
+    "url": "http://tv.nv2.info/live/Ez48880/25125mu94/706.m3u8",
     "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
   },
   {
-    "id": "arena_sport_6",
-    "name": "ARENA SPORT 6",
-    "url": "http://goldenpro.xyz:80/live/737918165295408/FU71M31M8C71/1059877.m3u8",
-    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
-  },
-  {
-    "id": "arena_sport_7",
-    "name": "ARENA SPORT 7",
-    "url": "http://goldenpro.xyz:80/live/737918165295408/FU71M31M8C71/1059851.m3u8",
-    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
-  },
-  {
-    "id": "arena_sport_8",
-    "name": "ARENA SPORT 8",
-    "url": "http://goldenpro.xyz:80/live/737918165295408/FU71M31M8C71/1059852.m3u8",
-    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
-  },
-  {
-    "id": "arena_sport_9",
-    "name": "ARENA SPORT 9",
-    "url": "http://goldenpro.xyz:80/live/737918165295408/FU71M31M8C71/1059853.m3u8",
-    "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
-  },
-  {
-    "id": "arena_sport_10",
-    "name": "ARENA SPORT 10",
-    "url": "http://goldenpro.xyz:80/live/737918165295408/FU71M31M8C71/1059854.m3u8",
+    "id": "dazn_3",
+    "name": "DAZN 3",
+    "url": "http://tv.nv2.info/live/Ez48880/25125mu94/705.m3u8",
     "logo": "https://c.top4top.io/p_3965zapnk1.jpg"
   }
 ]
