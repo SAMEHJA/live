@@ -3,35 +3,59 @@
   "category": "Live TV",
   "channels": [
     {
-          "channel_name": "عيلة 5 نجوم",
+      "channel_name": "شاهد افلام",
+      "stream_url": "https://blc2cr.linkip.org/live/90080_.m3u8"
+    },
+    {
+      "channel_name": "شاهد اكشن",
+      "stream_url": "https://blc2cr.linkip.org/live/90086_.m3u8"
+    },
+    {
+      "channel_name": "شاهد سينما",
+      "stream_url": "https://blc2cr.linkip.org/live/90083_.m3u8"
+    },
+    {
+      "channel_name": "شاهد رعب",
+      "stream_url": "https://blc2cr.linkip.org/live/90087_.m3u8"
+    },
+    {
+      "channel_name": "شاهد زمان",
+      "stream_url": "https://blc2cr.linkip.org/live/90082_.m3u8"
+    },
+    {
+      "channel_name": "شاهد هندي",
+      "stream_url": "https://blc2cr.linkip.org/live/90089_.m3u8"
+    },
+    {
+      "channel_name": "عيلة 5 نجوم",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210122"
     },
     {
-          "channel_name": "عيلة 6 نجوم",
+      "channel_name": "عيلة 6 نجوم",
       "stream_url": "http://mag.diamondtv.top/live/pG9TMenC/bFA58Gh/210123.m3u8"
     },
     {
-          "channel_name": "الخربة",
+      "channel_name": "الخربة",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210130"
     },
     {
-          "channel_name": "وادي الذئاب",
+      "channel_name": "وادي الذئاب",
       "stream_url": "http://a.norzro.cfd/8667593288/2505245402/834397"
     },
     {
-          "channel_name": "المؤسس عثمان",
+      "channel_name": "المؤسس عثمان",
       "stream_url": "http://a.norzro.cfd/8667593288/2505245402/834398"
     },
     {
-          "channel_name": "الحفرة",
+      "channel_name": "الحفرة",
       "stream_url": "http://a.norzro.cfd/8667593288/2505245402/834396"
     },
     {
-          "channel_name": "مسلسلات سورية",
+      "channel_name": "مسلسلات سورية",
       "stream_url": "http://a.norzro.cfd/8667593288/2505245402/834394"
     },
     {
-          "channel_name": "حريم السلطان",
+      "channel_name": "حريم السلطان",
       "stream_url": "http://a.norzro.cfd/8667593288/2505245402/834399"
     },
     {
@@ -43,15 +67,15 @@
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210147"
     },
     {
-          "channel_name": "مرايا 2000",
+      "channel_name": "مرايا 2000",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/369811"
     },
     {
-              "channel_name": "مرايا 2011",
+      "channel_name": "مرايا 2011",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210148"
     },
     {
-              "channel_name": "باب الحارة الجزء الأول",
+      "channel_name": "باب الحارة الجزء الأول",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210104"
     },
     {
@@ -63,63 +87,99 @@
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210106"
     },
     {
-          "channel_name": "باب الحارة الجزء الرابع",
+      "channel_name": "باب الحارة الجزء الرابع",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210107"
     },
     {
-          "channel_name": "باب الحارة الجزء الخامس",
+      "channel_name": "باب الحارة الجزء الخامس",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210108"
     },
     {
-          "channel_name": "باب الحارة الجزء السادس",
+      "channel_name": "باب الحارة الجزء السادس",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210109"
     },
     {
-              "channel_name": "باب الحارة الجزء السابع",
+      "channel_name": "باب الحارة الجزء السابع",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210110"
     },
     {
-              "channel_name": "زمن البرغوث الجزء الأول",
+      "channel_name": "زمن البرغوث الجزء الأول",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210094"
     },
     {
-              "channel_name": "زمن الرغوث الجزء الثاني",
+      "channel_name": "زمن الرغوث الجزء الثاني",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210095"
     },
     {
-                  "channel_name": "ضيعة ضايعة الجزء الأول",
+      "channel_name": "ضيعة ضايعة الجزء الأول",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210143"
     },
     {
-                  "channel_name": "ضيعة ضايعة الجزء الثاني",
+      "channel_name": "ضيعة ضايعة الجزء الثاني",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210144"
     },
     {
-                  "channel_name": "يوميات مدير عام الجزء الأول",
+      "channel_name": "يوميات مدير عام الجزء الأول",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210145"
     },
     {
-                  "channel_name": "يوميات مدير عام الجزء الثاني",
+      "channel_name": "يوميات مدير عام الجزء الثاني",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210146"
     },
     {
-                      "channel_name": "عودة غوار",
+      "channel_name": "عودة غوار",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210089"
     },
     {
-                      "channel_name": "أيام شامية",
+      "channel_name": "أيام شامية",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210093"
     },
     {
-                      "channel_name": "الخوالي",
+      "channel_name": "الخوالي",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210092"
     },
     {
-                      "channel_name": "ناس من ورق",
+      "channel_name": "ناس من ورق",
       "stream_url": "http://mag.diamondtv.top/pG9TMenC/bFA58Gh/210079"
     },
     {
-                      "channel_name": "كارتون مينا",
+      "channel_name": "TOM AND JERRY",
+      "stream_url": "http://ultra-vip.net:8080/live/achref2/mZj679Q/502898.m3u8"
+    },
+    {
+      "channel_name": "الكابتن",
+      "stream_url": "http://85.137.57.242:80/6590771499877914/8198837786139036/242476.ts"
+    },
+    {
+      "channel_name": "SHAUN THE SHEAP",
+      "stream_url": "http://85.137.57.242:80/6590771499877914/8198837786139036/131966.ts"
+    },
+    {
+      "channel_name": "MR BEAN",
+      "stream_url": "http://85.137.57.242:80/6590771499877914/8198837786139036/131970.ts"
+    },
+    {
+      "channel_name": "عدنان ولينا",
+      "stream_url": "http://85.137.57.242:80/6590771499877914/8198837786139036/131969.ts"
+    },
+    {
+      "channel_name": "KTV KIDS",
+      "stream_url": "https://blc2cr.linkip.org/live/90068_.m3u8"
+    },
+    {
+      "channel_name": "KTV KIDS 2",
+      "stream_url": "https://blc2cr.linkip.org/live/90069_.m3u8"
+    },
+    {
+      "channel_name": "BOX OFFICE KIDS",
+      "stream_url": "https://blc2cr.linkip.org/live/90031_.m3u8"
+    },
+    {
+      "channel_name": "شاهد كرتون",
+      "stream_url": "https://blc2cr.linkip.org/live/90084_.m3u8"
+    },
+    {
+      "channel_name": "كارتون مينا",
       "stream_url": "http://a.norzro.cfd/8667593288/2505245402/725877"
     },
     {
