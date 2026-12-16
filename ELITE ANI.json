@@ -1,0 +1,54 @@
+{
+  "bouquet_name": "elite animation",
+  "category": "Live TV",
+  "channels": [
+    {
+     "channel_name": "عدنان ولينا",
+      "stream_url": "http://85.137.57.242:80/6590771499877914/8198837786139036/131969.ts"
+    },
+    {
+      "channel_name": "KTV KIDS",
+      "stream_url": "https://blc2cr.linkip.org/live/90068_.m3u8"
+    },
+    {
+      "channel_name": "KTV KIDS 2",
+      "stream_url": "https://blc2cr.linkip.org/live/90069_.m3u8"
+    },
+    {
+      "channel_name": "BOX OFFICE KIDS",
+      "stream_url": "https://blc2cr.linkip.org/live/90031_.m3u8"
+    },
+    {
+      "channel_name": "شاهد كرتون",
+      "stream_url": "https://blc2cr.linkip.org/live/90084_.m3u8"
+    },
+    {
+      "channel_name": "كارتون مينا",
+      "stream_url": "http://a.norzro.cfd/8667593288/2505245402/725877"
+    },
+    {
+      "channel_name": "سبونج بوب",
+      "stream_url": "http://a.norzro.cfd/8667593288/2505245402/849362"
+    },
+    {
+      "channel_name": "SPONGE BOB 2",
+      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/1006991.ts"
+    },
+    {
+      "channel_name": "DISNEY 1",
+      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/584384.ts"
+    },
+    {
+      "channel_name": "DISNEY 2",
+      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/584383.ts"
+    },
+    {
+      "channel_name": "THE SMURFS",
+      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/1006993.ts"
+    },
+    {
+      "channel_name": "5 KIDS",
+      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/1206421.ts"
+    }
+  ]
+}
