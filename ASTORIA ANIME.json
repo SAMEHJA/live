@@ -1,5 +1,113 @@
 [
   {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 1",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 1,
+    "url": "https://archive.org/download/3_20261222_20261222/1.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 2",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 2,
+    "url": "https://archive.org/download/3_20261222_20261222/2.MP4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 3",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 3,
+    "url": "https://archive.org/download/3_20261222_20261222/3.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 4",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 4,
+    "url": "https://archive.org/download/3_20261222_20261222/4.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 5",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 5,
+    "url": "https://archive.org/download/3_20261222_20261222/5.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 6",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 6,
+    "url": "https://archive.org/download/3_20261222_20261222/6.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 7",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 7,
+    "url": "https://archive.org/download/3_20261222_20261222/7.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 8",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 8,
+    "url": "https://archive.org/download/3_20261222_20261222/8.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 9",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 9,
+    "url": "https://archive.org/download/3_20261222_20261222/9.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 10",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 10,
+    "url": "https://archive.org/download/3_20261222_20261222/10.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 11",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 11,
+    "url": "https://archive.org/download/3_20261222_20261222/11.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 12",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 12,
+    "url": "https://archive.org/download/3_20261222_20261222/12.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
     "episode_name": "Aoashi SEASON 2 - الحلقة 1",
     "series_name": "Aoashi SEASON 2",
     "episode_number": 1,
