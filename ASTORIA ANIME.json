@@ -1,5 +1,464 @@
 [
   {
+    "episode_name": "مغامرات السندباد - الحلقة 1",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 1,
+    "url": "https://archive.org/download/51_20261129/1.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 2",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 2,
+    "url": "https://archive.org/download/51_20261129/2.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 3",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 3,
+    "url": "https://archive.org/download/51_20261129/3.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 4",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 4,
+    "url": "https://archive.org/download/51_20261129/4.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 5",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 5,
+    "url": "https://archive.org/download/51_20261129/5.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 6",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 6,
+    "url": "https://archive.org/download/51_20261129/6.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 7",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 7,
+    "url": "https://archive.org/download/51_20261129/7.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 8",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 8,
+    "url": "https://archive.org/download/51_20261129/8.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 9",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 9,
+    "url": "https://archive.org/download/51_20261129/9.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 10",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 10,
+    "url": "https://archive.org/download/51_20261129/10.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 11",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 11,
+    "url": "https://archive.org/download/51_20261129/11.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 12",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 12,
+    "url": "https://archive.org/download/51_20261129/12.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 13",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 13,
+    "url": "https://archive.org/download/51_20261129/13.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 14",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 14,
+    "url": "https://archive.org/download/51_20261129/14.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 15",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 15,
+    "url": "https://archive.org/download/51_20261129/15.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 16",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 16,
+    "url": "https://archive.org/download/51_20261129/16.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 17",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 17,
+    "url": "https://archive.org/download/51_20261129/17.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 18",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 18,
+    "url": "https://archive.org/download/51_20261129/18.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 19",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 19,
+    "url": "https://archive.org/download/51_20261129/19.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 20",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 20,
+    "url": "https://archive.org/download/51_20261129/20.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 21",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 21,
+    "url": "https://archive.org/download/51_20261129/21.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 22",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 22,
+    "url": "https://archive.org/download/51_20261129/22.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 23",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 23,
+    "url": "https://archive.org/download/51_20261129/23.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 24",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 24,
+    "url": "https://archive.org/download/51_20261129/24.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 25",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 25,
+    "url": "https://archive.org/download/51_20261129/25.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 26",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 26,
+    "url": "https://archive.org/download/51_20261129/26.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 27",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 27,
+    "url": "https://archive.org/download/51_20261129/27.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 28",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 28,
+    "url": "https://archive.org/download/51_20261129/28.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 29",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 29,
+    "url": "https://archive.org/download/51_20261129/29.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 30",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 30,
+    "url": "https://archive.org/download/51_20261129/30.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 31",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 31,
+    "url": "https://archive.org/download/51_20261129/31.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 32",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 32,
+    "url": "https://archive.org/download/51_20261129/32.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 33",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 33,
+    "url": "https://archive.org/download/51_20261129/33.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 34",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 34,
+    "url": "https://archive.org/download/51_20261129/34.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 35",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 35,
+    "url": "https://archive.org/download/51_20261129/35.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 36",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 36,
+    "url": "https://archive.org/download/51_20261129/36.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 37",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 37,
+    "url": "https://archive.org/download/51_20261129/37.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 38",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 38,
+    "url": "https://archive.org/download/51_20261129/38.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 39",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 39,
+    "url": "https://archive.org/download/51_20261129/39.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 40",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 40,
+    "url": "https://archive.org/download/51_20261129/40.ts",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 41",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 41,
+    "url": "https://archive.org/download/51_20261129/41.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 42",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 42,
+    "url": "https://archive.org/download/51_20261129/42.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 43",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 43,
+    "url": "https://archive.org/download/51_20261129/43.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 44",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 44,
+    "url": "https://archive.org/download/51_20261129/44.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 45",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 45,
+    "url": "https://archive.org/download/51_20261129/45.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 46",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 46,
+    "url": "https://archive.org/download/51_20261129/46.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 47",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 47,
+    "url": "https://archive.org/download/51_20261129/47.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 48",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 48,
+    "url": "https://archive.org/download/51_20261129/48.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 49",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 49,
+    "url": "https://archive.org/download/51_20261129/49.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 50",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 50,
+    "url": "https://archive.org/download/51_20261129/50.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 51",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 51,
+    "url": "https://archive.org/download/51_20261129/51.ts",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
     "episode_name": "Record of Ragnarok SEASON 1 - الحلقة 1",
     "series_name": "Record of Ragnarok SEASON 1",
     "episode_number": 1,
