@@ -1,5 +1,239 @@
 [
   {
+    "episode_name": "عدنان ولينا - الحلقة 1",
+    "series_name": "عدنان ولينا",
+    "episode_number": 1,
+    "url": "https://archive.org/download/14_20261129/1.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 2",
+    "series_name": "عدنان ولينا",
+    "episode_number": 2,
+    "url": "https://archive.org/download/14_20261129/2.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 3",
+    "series_name": "عدنان ولينا",
+    "episode_number": 3,
+    "url": "https://archive.org/download/14_20261129/3.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 4",
+    "series_name": "عدنان ولينا",
+    "episode_number": 4,
+    "url": "https://archive.org/download/14_20261129/4.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 5",
+    "series_name": "عدنان ولينا",
+    "episode_number": 5,
+    "url": "https://archive.org/download/14_20261129/5.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 6",
+    "series_name": "عدنان ولينا",
+    "episode_number": 6,
+    "url": "https://archive.org/download/14_20261129/6.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 7",
+    "series_name": "عدنان ولينا",
+    "episode_number": 7,
+    "url": "https://archive.org/download/14_20261129/7.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 8",
+    "series_name": "عدنان ولينا",
+    "episode_number": 8,
+    "url": "https://archive.org/download/14_20261129/8.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 9",
+    "series_name": "عدنان ولينا",
+    "episode_number": 9,
+    "url": "https://archive.org/download/14_20261129/9.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 10",
+    "series_name": "عدنان ولينا",
+    "episode_number": 10,
+    "url": "https://archive.org/download/14_20261129/10.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 11",
+    "series_name": "عدنان ولينا",
+    "episode_number": 11,
+    "url": "https://archive.org/download/14_20261129/11.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 12",
+    "series_name": "عدنان ولينا",
+    "episode_number": 12,
+    "url": "https://archive.org/download/14_20261129/12.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 13",
+    "series_name": "عدنان ولينا",
+    "episode_number": 13,
+    "url": "https://archive.org/download/14_20261129/13.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 14",
+    "series_name": "عدنان ولينا",
+    "episode_number": 14,
+    "url": "https://archive.org/download/14_20261129/14.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 15",
+    "series_name": "عدنان ولينا",
+    "episode_number": 15,
+    "url": "https://archive.org/download/14_20261129/15.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 16",
+    "series_name": "عدنان ولينا",
+    "episode_number": 16,
+    "url": "https://archive.org/download/14_20261129/16.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 17",
+    "series_name": "عدنان ولينا",
+    "episode_number": 17,
+    "url": "https://archive.org/download/14_20261129/17.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 18",
+    "series_name": "عدنان ولينا",
+    "episode_number": 18,
+    "url": "https://archive.org/download/14_20261129/18.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 19",
+    "series_name": "عدنان ولينا",
+    "episode_number": 19,
+    "url": "https://archive.org/download/14_20261129/19.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 20",
+    "series_name": "عدنان ولينا",
+    "episode_number": 20,
+    "url": "https://archive.org/download/14_20261129/20.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 21",
+    "series_name": "عدنان ولينا",
+    "episode_number": 21,
+    "url": "https://archive.org/download/14_20261129/21.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 22",
+    "series_name": "عدنان ولينا",
+    "episode_number": 22,
+    "url": "https://archive.org/download/14_20261129/22.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 23",
+    "series_name": "عدنان ولينا",
+    "episode_number": 23,
+    "url": "https://archive.org/download/14_20261129/23.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 24",
+    "series_name": "عدنان ولينا",
+    "episode_number": 24,
+    "url": "https://archive.org/download/14_20261129/24.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 25",
+    "series_name": "عدنان ولينا",
+    "episode_number": 25,
+    "url": "https://archive.org/download/14_20261129/25.ts",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 26",
+    "series_name": "عدنان ولينا",
+    "episode_number": 26,
+    "url": "https://archive.org/download/14_20261129/26.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
     "episode_name": "مغامرات السندباد - الحلقة 1",
     "series_name": "مغامرات السندباد",
     "episode_number": 1,
