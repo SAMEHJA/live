@@ -1,5 +1,221 @@
 [
   {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 1",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 1,
+        "url": "https://archive.org/download/24_20261221/1.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 2",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 2,
+        "url": "https://archive.org/download/24_20261221/2.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 3",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 3,
+        "url": "https://archive.org/download/24_20261221/3.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 4",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 4,
+        "url": "https://archive.org/download/24_20261221/4.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 5",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 5,
+        "url": "https://archive.org/download/24_20261221/5.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 6",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 6,
+        "url": "https://archive.org/download/24_20261221/6.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 7",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 7,
+        "url": "https://archive.org/download/24_20261221/7.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 8",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 8,
+        "url": "https://archive.org/download/24_20261221/8.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 9",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 9,
+        "url": "https://archive.org/download/24_20261221/9.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 10",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 10,
+        "url": "https://archive.org/download/24_20261221/10.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 11",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 11,
+        "url": "https://archive.org/download/24_20261221/11.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 12",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 12,
+        "url": "https://archive.org/download/24_20261221/12.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 13",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 13,
+        "url": "https://archive.org/download/24_20261221/13.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 14",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 14,
+        "url": "https://archive.org/download/24_20261221/14.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 15",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 15,
+        "url": "https://archive.org/download/24_20261221/15.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 16",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 16,
+        "url": "https://archive.org/download/24_20261221/16.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 17",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 17,
+        "url": "https://archive.org/download/24_20261221/17.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 18",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 18,
+        "url": "https://archive.org/download/24_20261221/18.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 19",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 19,
+        "url": "https://archive.org/download/24_20261221/19.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 20",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 20,
+        "url": "https://archive.org/download/24_20261221/20.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 21",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 21,
+        "url": "https://archive.org/download/24_20261221/21.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 22",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 22,
+        "url": "https://archive.org/download/24_20261221/22.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 23",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 23,
+        "url": "https://archive.org/download/24_20261221/23.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 24",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 24,
+        "url": "https://archive.org/download/24_20261221/24.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
     "episode_name": "عدنان ولينا - الحلقة 1",
     "series_name": "عدنان ولينا",
     "episode_number": 1,
