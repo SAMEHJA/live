@@ -1,5 +1,3263 @@
 [
   {
+    "episode_name": "Black Bullet - الحلقة 1",
+    "series_name": "Black Bullet",
+    "episode_number": 1,
+    "url": "https://archive.org/download/01-x_20261223/01_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 2",
+    "series_name": "Black Bullet",
+    "episode_number": 2,
+    "url": "https://archive.org/download/01-x_20261223/02_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 3",
+    "series_name": "Black Bullet",
+    "episode_number": 3,
+    "url": "https://archive.org/download/01-x_20261223/03_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 4",
+    "series_name": "Black Bullet",
+    "episode_number": 4,
+    "url": "https://archive.org/download/01-x_20261223/04_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 5",
+    "series_name": "Black Bullet",
+    "episode_number": 5,
+    "url": "https://archive.org/download/01-x_20261223/05_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 6",
+    "series_name": "Black Bullet",
+    "episode_number": 6,
+    "url": "https://archive.org/download/01-x_20261223/06_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 7",
+    "series_name": "Black Bullet",
+    "episode_number": 7,
+    "url": "https://archive.org/download/01-x_20261223/07_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 8",
+    "series_name": "Black Bullet",
+    "episode_number": 8,
+    "url": "https://archive.org/download/01-x_20261223/08_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 9",
+    "series_name": "Black Bullet",
+    "episode_number": 9,
+    "url": "https://archive.org/download/01-x_20261223/09_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 10",
+    "series_name": "Black Bullet",
+    "episode_number": 10,
+    "url": "https://archive.org/download/01-x_20261223/10_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 11",
+    "series_name": "Black Bullet",
+    "episode_number": 11,
+    "url": "https://archive.org/download/01-x_20261223/11_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 12",
+    "series_name": "Black Bullet",
+    "episode_number": 12,
+    "url": "https://archive.org/download/01-x_20261223/12_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Black Bullet - الحلقة 13",
+    "series_name": "Black Bullet",
+    "episode_number": 13,
+    "url": "https://archive.org/download/01-x_20261223/13_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/4UOpAafs6PCsZ8AwlCjGVIVn2ET.jpg",
+    "group": "Black Bullet",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 1",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 1,
+    "url": "https://archive.org/download/10-b_20261223/01_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 2",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 2,
+    "url": "https://archive.org/download/10-b_20261223/02_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 3",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 3,
+    "url": "https://archive.org/download/10-b_20261223/03_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 4",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 4,
+    "url": "https://archive.org/download/10-b_20261223/04_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 5",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 5,
+    "url": "https://archive.org/download/10-b_20261223/05_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 6",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 6,
+    "url": "https://archive.org/download/10-b_20261223/06_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 7",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 7,
+    "url": "https://archive.org/download/10-b_20261223/07_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 8",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 8,
+    "url": "https://archive.org/download/10-b_20261223/08_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 9",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 9,
+    "url": "https://archive.org/download/10-b_20261223/09_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 10",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 10,
+    "url": "https://archive.org/download/10-b_20261223/10_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 11",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 11,
+    "url": "https://archive.org/download/10-b_20261223/11_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 12",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 12,
+    "url": "https://archive.org/download/10-b_20261223/12_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 13",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 13,
+    "url": "https://archive.org/download/10-b_20261223/13_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 2 - الحلقة 14",
+    "series_name": "Rising Impact Season 2",
+    "episode_number": 14,
+    "url": "https://archive.org/download/10-b_20261223/14_B.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1495/158418l.jpg",
+    "group": "Rising Impact Season 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 1",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 1,
+    "url": "https://archive.org/download/10-b_20261223/01_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 2",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 2,
+    "url": "https://archive.org/download/10-b_20261223/02_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 3",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 3,
+    "url": "https://archive.org/download/10-b_20261223/03_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 4",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 4,
+    "url": "https://archive.org/download/10-b_20261223/04_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 5",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 5,
+    "url": "https://archive.org/download/10-b_20261223/05_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 6",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 6,
+    "url": "https://archive.org/download/10-b_20261223/06_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 7",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 7,
+    "url": "https://archive.org/download/10-b_20261223/07_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 8",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 8,
+    "url": "https://archive.org/download/10-b_20261223/08_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 9",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 9,
+    "url": "https://archive.org/download/10-b_20261223/09_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 10",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 10,
+    "url": "https://archive.org/download/10-b_20261223/10_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 11",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 11,
+    "url": "https://archive.org/download/10-b_20261223/11_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Rising Impact Season 1 - الحلقة 12",
+    "series_name": "Rising Impact Season 1",
+    "episode_number": 12,
+    "url": "https://archive.org/download/10-b_20261223/12_A.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/i0jKVRkxf12hOUR1RZF62r9WdCk.jpg",
+    "group": "Rising Impact Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 1",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 1,
+    "url": "https://archive.org/download/03-b_20261223/01_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 2",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 2,
+    "url": "https://archive.org/download/03-b_20261223/02_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 3",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 3,
+    "url": "https://archive.org/download/03-b_20261223/03_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 4",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 4,
+    "url": "https://archive.org/download/03-b_20261223/04_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 5",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 5,
+    "url": "https://archive.org/download/03-b_20261223/05_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 6",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 6,
+    "url": "https://archive.org/download/03-b_20261223/06_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 7",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 7,
+    "url": "https://archive.org/download/03-b_20261223/07_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 8",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 8,
+    "url": "https://archive.org/download/03-b_20261223/08_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 9",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 9,
+    "url": "https://archive.org/download/03-b_20261223/09_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 10",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 10,
+    "url": "https://archive.org/download/03-b_20261223/10_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 11",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 11,
+    "url": "https://archive.org/download/03-b_20261223/11_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Boukyaku Battery - الحلقة 12",
+    "series_name": "Boukyaku Battery",
+    "episode_number": 12,
+    "url": "https://archive.org/download/03-b_20261223/12_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/rPDKTLc0SkEAgKuMChm5Zjw7fed.jpg",
+    "group": "Boukyaku Battery",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 1",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 1,
+    "url": "https://archive.org/download/06-p_20261223/01_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 2",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 2,
+    "url": "https://archive.org/download/06-p_20261223/02_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 3",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 3,
+    "url": "https://archive.org/download/06-p_20261223/03_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 4",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 4,
+    "url": "https://archive.org/download/06-p_20261223/04_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 5",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 5,
+    "url": "https://archive.org/download/06-p_20261223/05_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 6",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 6,
+    "url": "https://archive.org/download/06-p_20261223/06_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 7",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 7,
+    "url": "https://archive.org/download/06-p_20261223/07_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 8",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 8,
+    "url": "https://archive.org/download/06-p_20261223/08_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 9",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 9,
+    "url": "https://archive.org/download/06-p_20261223/09_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 10",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 10,
+    "url": "https://archive.org/download/06-p_20261223/10_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 11",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 11,
+    "url": "https://archive.org/download/06-p_20261223/11_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Benriya Saitou-san Isekai ni Iku - الحلقة 12",
+    "series_name": "Benriya Saitou-san Isekai ni Iku",
+    "episode_number": 12,
+    "url": "https://archive.org/download/06-p_20261223/12_P.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/xp404PMU2cGsODMTIkkUizbYhcm.jpg",
+    "group": "Benriya Saitou-san Isekai ni Iku",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 1",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 1,
+    "url": "https://archive.org/download/10-m_20261223/01_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 2",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 2,
+    "url": "https://archive.org/download/10-m_20261223/02_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 3",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 3,
+    "url": "https://archive.org/download/10-m_20261223/03_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 4",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 4,
+    "url": "https://archive.org/download/10-m_20261223/04_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 5",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 5,
+    "url": "https://archive.org/download/10-m_20261223/05_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 6",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 6,
+    "url": "https://archive.org/download/10-m_20261223/06_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 7",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 7,
+    "url": "https://archive.org/download/10-m_20261223/07_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 8",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 8,
+    "url": "https://archive.org/download/10-m_20261223/08_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 9",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 9,
+    "url": "https://archive.org/download/10-m_20261223/09_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 10",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 10,
+    "url": "https://archive.org/download/10-m_20261223/10_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 11",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 11,
+    "url": "https://archive.org/download/10-m_20261223/11_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yosuga-hen Season 5 - الحلقة 12",
+    "series_name": "Ao no Exorcist: Yosuga-hen Season 5",
+    "episode_number": 12,
+    "url": "https://archive.org/download/10-m_20261223/12_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1390/147040l.jpg",
+    "group": "Ao no Exorcist: Yosuga-hen Season 5",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 1",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 1,
+    "url": "https://archive.org/download/d-05_20261223/D_01.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 2",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 2,
+    "url": "https://archive.org/download/d-05_20261223/D_02.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 3",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 3,
+    "url": "https://archive.org/download/d-05_20261223/D_03.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 4",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 4,
+    "url": "https://archive.org/download/d-05_20261223/D_04.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 5",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 5,
+    "url": "https://archive.org/download/d-05_20261223/D_05.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 6",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 6,
+    "url": "https://archive.org/download/d-05_20261223/D_06.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 7",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 7,
+    "url": "https://archive.org/download/d-05_20261223/D_07.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 8",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 8,
+    "url": "https://archive.org/download/d-05_20261223/D_08.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 9",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 9,
+    "url": "https://archive.org/download/d-05_20261223/D_09.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 10",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 10,
+    "url": "https://archive.org/download/d-05_20261223/D_10.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 11",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 11,
+    "url": "https://archive.org/download/d-05_20261223/D_11.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 12",
+    "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "episode_number": 12,
+    "url": "https://archive.org/download/d-05_20261223/D_12.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+    "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+    "genre": "اكشن"
+  },
+  {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 1",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 1,
+        "url": "https://archive.org/download/d-05_20261223/D_01.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 2",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 2,
+        "url": "https://archive.org/download/d-05_20261223/D_02.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 3",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 3,
+        "url": "https://archive.org/download/d-05_20261223/D_03.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 4",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 4,
+        "url": "https://archive.org/download/d-05_20261223/D_04.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 5",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 5,
+        "url": "https://archive.org/download/d-05_20261223/D_05.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 6",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 6,
+        "url": "https://archive.org/download/d-05_20261223/D_06.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 7",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 7,
+        "url": "https://archive.org/download/d-05_20261223/D_07.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 8",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 8,
+        "url": "https://archive.org/download/d-05_20261223/D_08.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 9",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 9,
+        "url": "https://archive.org/download/d-05_20261223/D_09.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 10",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 10,
+        "url": "https://archive.org/download/d-05_20261223/D_10.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 11",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 11,
+        "url": "https://archive.org/download/d-05_20261223/D_11.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+    },
+    {
+        "episode_name": "Ao no Exorcist: Yuki no Hate-hen Season 4 - الحلقة 12",
+        "series_name": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "episode_number": 12,
+        "url": "https://archive.org/download/d-05_20261223/D_12.mkv",
+        "logo": "https://cdn.myanimelist.net/images/anime/1617/144043l.jpg",
+        "group": "Ao no Exorcist: Yuki no Hate-hen Season 4",
+        "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 1",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 1,
+    "url": "https://archive.org/download/10-x_20261223/01_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 2",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 2,
+    "url": "https://archive.org/download/10-x_20261223/02_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 3",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 3,
+    "url": "https://archive.org/download/10-x_20261223/03_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 4",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 4,
+    "url": "https://archive.org/download/10-x_20261223/04_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 5",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 5,
+    "url": "https://archive.org/download/10-x_20261223/05_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 6",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 6,
+    "url": "https://archive.org/download/10-x_20261223/06_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 7",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 7,
+    "url": "https://archive.org/download/10-x_20261223/07_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 8",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 8,
+    "url": "https://archive.org/download/10-x_20261223/08_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 9",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 9,
+    "url": "https://archive.org/download/10-x_20261223/09_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 10",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 10,
+    "url": "https://archive.org/download/10-x_20261223/10_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 11",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 11,
+    "url": "https://archive.org/download/10-x_20261223/11_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3 - الحلقة 12",
+    "series_name": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "episode_number": 12,
+    "url": "https://archive.org/download/10-x_20261223/12_X.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1521/138381l.jpg",
+    "group": "Ao no Exorcist: Shimane Illuminati-hen Season 3",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 1",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 1,
+    "url": "https://archive.org/download/11-m_20261223/01_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 2",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 2,
+    "url": "https://archive.org/download/11-m_20261223/02_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 3",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 3,
+    "url": "https://archive.org/download/11-m_20261223/03_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 4",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 4,
+    "url": "https://archive.org/download/11-m_20261223/04_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 5",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 5,
+    "url": "https://archive.org/download/11-m_20261223/05_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 6",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 6,
+    "url": "https://archive.org/download/11-m_20261223/06_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 7",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 7,
+    "url": "https://archive.org/download/11-m_20261223/08_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 8",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 8,
+    "url": "https://archive.org/download/11-m_20261223/09_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 9",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 9,
+    "url": "https://archive.org/download/11-m_20261223/10_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 10",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 10,
+    "url": "https://archive.org/download/11-m_20261223/11_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2 - الحلقة 11",
+    "series_name": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "episode_number": 11,
+    "url": "https://archive.org/download/11-m_20261223/12_M.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/5/85201l.jpg",
+    "group": "Ao no Exorcist: Kyoto Fujouou-hen Season 2",
+    "genre": "أكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 1",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 1,
+    "url": "https://archive.org/download/24_20261223/01_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 2",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 2,
+    "url": "https://archive.org/download/24_20261223/02_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 3",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 3,
+    "url": "https://archive.org/download/24_20261223/03_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 4",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 4,
+    "url": "https://archive.org/download/24_20261223/04_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 5",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 5,
+    "url": "https://archive.org/download/24_20261223/05_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 6",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 6,
+    "url": "https://archive.org/download/24_20261223/06_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 7",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 7,
+    "url": "https://archive.org/download/24_20261223/07_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 8",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 8,
+    "url": "https://archive.org/download/24_20261223/08_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 9",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 9,
+    "url": "https://archive.org/download/24_20261223/09_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 10",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 10,
+    "url": "https://archive.org/download/24_20261223/10_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 11",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 11,
+    "url": "https://archive.org/download/24_20261223/11_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 12",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 12,
+    "url": "https://archive.org/download/24_20261223/12_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 13",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 13,
+    "url": "https://archive.org/download/24_20261223/13_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 14",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 14,
+    "url": "https://archive.org/download/24_20261223/14_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 15",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 15,
+    "url": "https://archive.org/download/24_20261223/15_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 16",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 16,
+    "url": "https://archive.org/download/24_20261223/16_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 17",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 17,
+    "url": "https://archive.org/download/24_20261223/17_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 18",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 18,
+    "url": "https://archive.org/download/24_20261223/18_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 19",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 19,
+    "url": "https://archive.org/download/24_20261223/19_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 20",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 20,
+    "url": "https://archive.org/download/24_20261223/20_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 21",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 21,
+    "url": "https://archive.org/download/24_20261223/21_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 22",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 22,
+    "url": "https://archive.org/download/24_20261223/22_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 23",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 23,
+    "url": "https://archive.org/download/24_20261223/23.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 24",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 24,
+    "url": "https://archive.org/download/24_20261223/24.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Ao no Exorcist Season 1 - الحلقة 25",
+    "series_name": "Ao no Exorcist Season 1",
+    "episode_number": 25,
+    "url": "https://archive.org/download/24_20261223/25.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/kpNoqNmElzGUEcEoZyfFwvYXMsR.jpg",
+    "group": "Ao no Exorcist Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 1",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 1,
+    "url": "https://archive.org/download/05-b_20261223/01_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 2",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 2,
+    "url": "https://archive.org/download/05-b_20261223/02_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 3",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 3,
+    "url": "https://archive.org/download/05-b_20261223/03_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 4",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 4,
+    "url": "https://archive.org/download/05-b_20261223/04_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 5",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 5,
+    "url": "https://archive.org/download/05-b_20261223/05_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 6",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 6,
+    "url": "https://archive.org/download/05-b_20261223/06_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 7",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 7,
+    "url": "https://archive.org/download/05-b_20261223/07_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 8",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 8,
+    "url": "https://archive.org/download/05-b_20261223/08_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 9",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 9,
+    "url": "https://archive.org/download/05-b_20261223/09_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 10",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 10,
+    "url": "https://archive.org/download/05-b_20261223/10_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 11",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 11,
+    "url": "https://archive.org/download/05-b_20261223/11_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Tetsunabe no Jan! Season 1 - الحلقة 12",
+    "series_name": "Tetsunabe no Jan! Season 1",
+    "episode_number": 12,
+    "url": "https://archive.org/download/05-b_20261223/12_B.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/qD4qUOIX2wF67tnhhCWVbkwQuhs.jpg",
+    "group": "Tetsunabe no Jan! Season 1",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 1",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 1,
+    "url": "https://archive.org/download/13-d_20261222/01_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 2",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 2,
+    "url": "https://archive.org/download/13-d_20261222/02_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 3",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 3,
+    "url": "https://archive.org/download/13-d_20261222/03_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 4",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 4,
+    "url": "https://archive.org/download/13-d_20261222/04_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 5",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 5,
+    "url": "https://archive.org/download/13-d_20261222/05_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 6",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 6,
+    "url": "https://archive.org/download/13-d_20261222/06_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 7",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 7,
+    "url": "https://archive.org/download/13-d_20261222/07_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 8",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 8,
+    "url": "https://archive.org/download/13-d_20261222/08_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 9",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 9,
+    "url": "https://archive.org/download/13-d_20261222/09_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 10",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 10,
+    "url": "https://archive.org/download/13-d_20261222/10_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 11",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 11,
+    "url": "https://archive.org/download/13-d_20261222/11_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 12",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 12,
+    "url": "https://archive.org/download/13-d_20261222/12_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Darwin Jihen Season 1 - الحلقة 13",
+    "series_name": "Darwin Jihen Season 1",
+    "episode_number": 13,
+    "url": "https://archive.org/download/13-d_20261222/13_D.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/k7NYVqvImisc0SHBY52IgbSYVc3.jpg",
+    "group": "Darwin Jihen Season 1",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Dandelion Season 1 - الحلقة 1",
+    "series_name": "Dandelion Season 1",
+    "episode_number": 1,
+    "url": "https://archive.org/download/1-v_20261223/1_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/r5Cq5wax0sQ1ModcZXWKyXF1xpy.jpg",
+    "group": "Dandelion Season 1",
+    "genre": "غموض"
+  },
+  {
+    "episode_name": "Dandelion Season 1 - الحلقة 2",
+    "series_name": "Dandelion Season 1",
+    "episode_number": 2,
+    "url": "https://archive.org/download/1-v_20261223/2_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/r5Cq5wax0sQ1ModcZXWKyXF1xpy.jpg",
+    "group": "Dandelion Season 1",
+    "genre": "غموض"
+  },
+  {
+    "episode_name": "Dandelion Season 1 - الحلقة 3",
+    "series_name": "Dandelion Season 1",
+    "episode_number": 3,
+    "url": "https://archive.org/download/1-v_20261223/3_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/r5Cq5wax0sQ1ModcZXWKyXF1xpy.jpg",
+    "group": "Dandelion Season 1",
+    "genre": "غموض"
+  },
+  {
+    "episode_name": "Dandelion Season 1 - الحلقة 4",
+    "series_name": "Dandelion Season 1",
+    "episode_number": 4,
+    "url": "https://archive.org/download/1-v_20261223/4_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/r5Cq5wax0sQ1ModcZXWKyXF1xpy.jpg",
+    "group": "Dandelion Season 1",
+    "genre": "غموض"
+  },
+  {
+    "episode_name": "Dandelion Season 1 - الحلقة 5",
+    "series_name": "Dandelion Season 1",
+    "episode_number": 5,
+    "url": "https://archive.org/download/1-v_20261223/5_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/r5Cq5wax0sQ1ModcZXWKyXF1xpy.jpg",
+    "group": "Dandelion Season 1",
+    "genre": "غموض"
+  },
+  {
+    "episode_name": "Dandelion Season 1 - الحلقة 6",
+    "series_name": "Dandelion Season 1",
+    "episode_number": 6,
+    "url": "https://archive.org/download/1-v_20261223/6_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/r5Cq5wax0sQ1ModcZXWKyXF1xpy.jpg",
+    "group": "Dandelion Season 1",
+    "genre": "غموض"
+  },
+  {
+    "episode_name": "Dandelion Season 1 - الحلقة 7",
+    "series_name": "Dandelion Season 1",
+    "episode_number": 7,
+    "url": "https://archive.org/download/1-v_20261223/7_V.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/r5Cq5wax0sQ1ModcZXWKyXF1xpy.jpg",
+    "group": "Dandelion Season 1",
+    "genre": "غموض"
+  },
+  {
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 1",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 1,
+"url": "https://archive.org/download/11-s_20261222/01_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 2",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 2,
+"url": "https://archive.org/download/11-s_20261222/02_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 3",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 3,
+"url": "https://archive.org/download/11-s_20261222/03_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 4",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 4,
+"url": "https://archive.org/download/11-s_20261222/04_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 5",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 5,
+"url": "https://archive.org/download/11-s_20261222/05_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 6",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 6,
+"url": "https://archive.org/download/11-s_20261222/06_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 7",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 7,
+"url": "https://archive.org/download/11-s_20261222/07_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 8",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 8,
+"url": "https://archive.org/download/11-s_20261222/08_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 9",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 9,
+"url": "https://archive.org/download/11-s_20261222/09_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 10",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 10,
+"url": "https://archive.org/download/11-s_20261222/10_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 11",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 11,
+"url": "https://archive.org/download/11-s_20261222/11_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 12",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 12,
+"url": "https://archive.org/download/11-s_20261222/12_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+"episode_name": "Hidarikiki no Eren Season 1 - الحلقة 13",
+"series_name": "Hidarikiki no Eren Season 1",
+"episode_number": 13,
+"url": "https://archive.org/download/11-s_20261222/13_S.mkv",
+"logo": "https://image.tmdb.org/t/p/w1280/l0MOb1P0XqvKzN30On8kTBljuRs.jpg",
+"group": "Hidarikiki no Eren Season 1",
+"genre": "رومانسي"
+},
+{
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 1",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 1,
+        "url": "https://archive.org/download/12-t_20261222/01_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 2",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 2,
+        "url": "https://archive.org/download/12-t_20261222/02_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 3",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 3,
+        "url": "https://archive.org/download/12-t_20261222/03_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 4",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 4,
+        "url": "https://archive.org/download/12-t_20261222/04_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 5",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 5,
+        "url": "https://archive.org/download/12-t_20261222/05_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 6",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 6,
+        "url": "https://archive.org/download/12-t_20261222/06_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 7",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 7,
+        "url": "https://archive.org/download/12-t_20261222/07_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 8",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 8,
+        "url": "https://archive.org/download/12-t_20261222/08_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 9",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 9,
+        "url": "https://archive.org/download/12-t_20261222/09_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 10",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 10,
+        "url": "https://archive.org/download/12-t_20261222/10_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 11",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 11,
+        "url": "https://archive.org/download/12-t_20261222/11_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+        "episode_name": "Hime Kishi wa Barbaroi no Yome Season 1 - الحلقة 12",
+        "series_name": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "episode_number": 12,
+        "url": "https://archive.org/download/12-t_20261222/12_T.mkv",
+        "logo": "https://image.tmdb.org/t/p/w1280/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg",
+        "group": "Hime Kishi wa Barbaroi no Yome Season 1",
+        "genre": "فانتازيا"
+    },
+    {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 1",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 1,
+    "url": "https://archive.org/download/09-x_20261222/01_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 2",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 2,
+    "url": "https://archive.org/download/09-x_20261222/02_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 3",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 3,
+    "url": "https://archive.org/download/09-x_20261222/03_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 4",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 4,
+    "url": "https://archive.org/download/09-x_20261222/04_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 5",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 5,
+    "url": "https://archive.org/download/09-x_20261222/05_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 6",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 6,
+    "url": "https://archive.org/download/09-x_20261222/06_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 7",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 7,
+    "url": "https://archive.org/download/09-x_20261222/07_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 8",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 8,
+    "url": "https://archive.org/download/09-x_20261222/08_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 9",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 9,
+    "url": "https://archive.org/download/09-x_20261222/09_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 10",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 10,
+    "url": "https://archive.org/download/09-x_20261222/10_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 11",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 11,
+    "url": "https://archive.org/download/09-x_20261222/11_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 12",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 12,
+    "url": "https://archive.org/download/09-x_20261222/12_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Tongari Boushi no Atelier - الحلقة 13",
+    "series_name": "Tongari Boushi no Atelier",
+    "episode_number": 13,
+    "url": "https://archive.org/download/09-x_20261222/13_X.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/2rvA4ARv4d1HdMZN4Yi6gEMvuZf.jpg",
+    "group": "Tongari Boushi no Atelier",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 1",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 1,
+    "url": "https://archive.org/download/01-a_20261222/01_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 2",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 2,
+    "url": "https://archive.org/download/01-a_20261222/02_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 3",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 3,
+    "url": "https://archive.org/download/01-a_20261222/03_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 4",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 4,
+    "url": "https://archive.org/download/01-a_20261222/04_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 5",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 5,
+    "url": "https://archive.org/download/01-a_20261222/05_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 6",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 6,
+    "url": "https://archive.org/download/01-a_20261222/06_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 7",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 7,
+    "url": "https://archive.org/download/01-a_20261222/07_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 8",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 8,
+    "url": "https://archive.org/download/01-a_20261222/08_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 9",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 9,
+    "url": "https://archive.org/download/01-a_20261222/09_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 10",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 10,
+    "url": "https://archive.org/download/01-a_20261222/10_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 11",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 11,
+    "url": "https://archive.org/download/01-a_20261222/11_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! Season 2 - الحلقة 12",
+    "series_name": "Spare Me, Great Lord! Season 2",
+    "episode_number": 12,
+    "url": "https://archive.org/download/01-a_20261222/12_A.mkv",
+    "logo": "https://cdn.myanimelist.net/images/anime/1038/137661l.jpg",
+    "group": "Spare Me, Great Lord! Season 2",
+    "genre": "فانتازيا"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 1",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 1,
+    "url": "https://archive.org/download/07-t_20261222/01_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 2",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 2,
+    "url": "https://archive.org/download/07-t_20261222/02_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 3",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 3,
+    "url": "https://archive.org/download/07-t_20261222/03_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 4",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 4,
+    "url": "https://archive.org/download/07-t_20261222/04_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 5",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 5,
+    "url": "https://archive.org/download/07-t_20261222/05_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 6",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 6,
+    "url": "https://archive.org/download/07-t_20261222/06_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 7",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 7,
+    "url": "https://archive.org/download/07-t_20261222/07_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 8",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 8,
+    "url": "https://archive.org/download/07-t_20261222/08_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 9",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 9,
+    "url": "https://archive.org/download/07-t_20261222/09_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 10",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 10,
+    "url": "https://archive.org/download/07-t_20261222/10_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 11",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 11,
+    "url": "https://archive.org/download/07-t_20261222/11_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 12",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 12,
+    "url": "https://archive.org/download/07-t_20261222/12_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Sparks of Tomorrow - الحلقة 13",
+    "series_name": "Sparks of Tomorrow",
+    "episode_number": 13,
+    "url": "https://archive.org/download/07-t_20261222/13_T.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "group": "Sparks of Tomorrow",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 1",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 1,
+    "url": "https://archive.org/download/3_20261222_20261222/1.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 2",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 2,
+    "url": "https://archive.org/download/3_20261222_20261222/2.MP4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 3",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 3,
+    "url": "https://archive.org/download/3_20261222_20261222/3.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 4",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 4,
+    "url": "https://archive.org/download/3_20261222_20261222/4.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 5",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 5,
+    "url": "https://archive.org/download/3_20261222_20261222/5.mkv",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 6",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 6,
+    "url": "https://archive.org/download/3_20261222_20261222/6.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 7",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 7,
+    "url": "https://archive.org/download/3_20261222_20261222/7.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 8",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 8,
+    "url": "https://archive.org/download/3_20261222_20261222/8.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 9",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 9,
+    "url": "https://archive.org/download/3_20261222_20261222/9.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 10",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 10,
+    "url": "https://archive.org/download/3_20261222_20261222/10.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 11",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 11,
+    "url": "https://archive.org/download/3_20261222_20261222/11.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Spare Me, Great Lord! - الحلقة 12",
+    "series_name": "Spare Me, Great Lord!",
+    "episode_number": 12,
+    "url": "https://archive.org/download/3_20261222_20261222/12.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/t4acTRObMh2VlSQWwZAxyS5pO1s.jpg",
+    "group": "Spare Me, Great Lord!",
+    "genre": "اكشن"
+  },
+  {
+    "episode_name": "Aoashi SEASON 2 - الحلقة 1",
+    "series_name": "Aoashi SEASON 2",
+    "episode_number": 1,
+    "url": "https://archive.org/download/s_20261222_202612/%D9%A1_S.ts",
+    "logo": "https://cdn.myanimelist.net/images/anime/1295/158726.jpg",
+    "group": "Aoashi SEASON 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Aoashi SEASON 2 - الحلقة 2",
+    "series_name": "Aoashi SEASON 2",
+    "episode_number": 2,
+    "url": "https://archive.org/download/s_20261222_202612/%D9%A2_S.ts",
+    "logo": "https://cdn.myanimelist.net/images/anime/1295/158726.jpg",
+    "group": "Aoashi SEASON 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Aoashi SEASON 2 - الحلقة 3",
+    "series_name": "Aoashi SEASON 2",
+    "episode_number": 3,
+    "url": "https://archive.org/download/s_20261222_202612/%D9%A3_S.mp4",
+    "logo": "https://cdn.myanimelist.net/images/anime/1295/158726.jpg",
+    "group": "Aoashi SEASON 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Aoashi SEASON 2 - الحلقة 4",
+    "series_name": "Aoashi SEASON 2",
+    "episode_number": 4,
+    "url": "https://archive.org/download/s_20261222_202612/%D9%A4_S.mp4",
+    "logo": "https://cdn.myanimelist.net/images/anime/1295/158726.jpg",
+    "group": "Aoashi SEASON 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Aoashi SEASON 2 - الحلقة 5",
+    "series_name": "Aoashi SEASON 2",
+    "episode_number": 5,
+    "url": "https://archive.org/download/s_20261222_202612/%D9%A5_S.mp4",
+    "logo": "https://cdn.myanimelist.net/images/anime/1295/158726.jpg",
+    "group": "Aoashi SEASON 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Aoashi SEASON 2 - الحلقة 6",
+    "series_name": "Aoashi SEASON 2",
+    "episode_number": 6,
+    "url": "https://archive.org/download/s_20261222_202612/6.ts",
+    "logo": "https://cdn.myanimelist.net/images/anime/1295/158726.jpg",
+    "group": "Aoashi SEASON 2",
+    "genre": "رياضة"
+  },
+  {
+    "episode_name": "Aoashi SEASON 2 - الحلقة 7",
+    "series_name": "Aoashi SEASON 2",
+    "episode_number": 7,
+    "url": "https://archive.org/download/s_20261222_202612/%D9%A7_S.mp4",
+    "logo": "https://cdn.myanimelist.net/images/anime/1295/158726.jpg",
+    "group": "Aoashi SEASON 2",
+    "genre": "رياضة"
+  },
+  {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 1",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 1,
+        "url": "https://archive.org/download/24_20261221/1.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 2",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 2,
+        "url": "https://archive.org/download/24_20261221/2.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 3",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 3,
+        "url": "https://archive.org/download/24_20261221/3.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 4",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 4,
+        "url": "https://archive.org/download/24_20261221/4.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 5",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 5,
+        "url": "https://archive.org/download/24_20261221/5.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 6",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 6,
+        "url": "https://archive.org/download/24_20261221/6.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 7",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 7,
+        "url": "https://archive.org/download/24_20261221/7.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 8",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 8,
+        "url": "https://archive.org/download/24_20261221/8.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 9",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 9,
+        "url": "https://archive.org/download/24_20261221/9.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 10",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 10,
+        "url": "https://archive.org/download/24_20261221/10.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 11",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 11,
+        "url": "https://archive.org/download/24_20261221/11.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 12",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 12,
+        "url": "https://archive.org/download/24_20261221/12.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 13",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 13,
+        "url": "https://archive.org/download/24_20261221/13.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 14",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 14,
+        "url": "https://archive.org/download/24_20261221/14.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 15",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 15,
+        "url": "https://archive.org/download/24_20261221/15.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 16",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 16,
+        "url": "https://archive.org/download/24_20261221/16.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 17",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 17,
+        "url": "https://archive.org/download/24_20261221/17.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 18",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 18,
+        "url": "https://archive.org/download/24_20261221/18.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 19",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 19,
+        "url": "https://archive.org/download/24_20261221/19.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 20",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 20,
+        "url": "https://archive.org/download/24_20261221/20.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 21",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 21,
+        "url": "https://archive.org/download/24_20261221/21.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 22",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 22,
+        "url": "https://archive.org/download/24_20261221/22.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 23",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 23,
+        "url": "https://archive.org/download/24_20261221/23.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+        "episode_name": "Aoashi SEASON 1 - الحلقة 24",
+        "series_name": "Aoashi SEASON 1",
+        "episode_number": 24,
+        "url": "https://archive.org/download/24_20261221/24.mp4",
+        "logo": "https://image.tmdb.org/t/p/w1280/wykCBfq1FPElWxW1FR5FhLrA5JQ.jpg",
+        "group": "Aoashi SEASON 1",
+        "genre": "رياضة"
+    },
+    {
+    "episode_name": "عدنان ولينا - الحلقة 1",
+    "series_name": "عدنان ولينا",
+    "episode_number": 1,
+    "url": "https://archive.org/download/14_20261129/1.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 2",
+    "series_name": "عدنان ولينا",
+    "episode_number": 2,
+    "url": "https://archive.org/download/14_20261129/2.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 3",
+    "series_name": "عدنان ولينا",
+    "episode_number": 3,
+    "url": "https://archive.org/download/14_20261129/3.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 4",
+    "series_name": "عدنان ولينا",
+    "episode_number": 4,
+    "url": "https://archive.org/download/14_20261129/4.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 5",
+    "series_name": "عدنان ولينا",
+    "episode_number": 5,
+    "url": "https://archive.org/download/14_20261129/5.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 6",
+    "series_name": "عدنان ولينا",
+    "episode_number": 6,
+    "url": "https://archive.org/download/14_20261129/6.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 7",
+    "series_name": "عدنان ولينا",
+    "episode_number": 7,
+    "url": "https://archive.org/download/14_20261129/7.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 8",
+    "series_name": "عدنان ولينا",
+    "episode_number": 8,
+    "url": "https://archive.org/download/14_20261129/8.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 9",
+    "series_name": "عدنان ولينا",
+    "episode_number": 9,
+    "url": "https://archive.org/download/14_20261129/9.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 10",
+    "series_name": "عدنان ولينا",
+    "episode_number": 10,
+    "url": "https://archive.org/download/14_20261129/10.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 11",
+    "series_name": "عدنان ولينا",
+    "episode_number": 11,
+    "url": "https://archive.org/download/14_20261129/11.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 12",
+    "series_name": "عدنان ولينا",
+    "episode_number": 12,
+    "url": "https://archive.org/download/14_20261129/12.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 13",
+    "series_name": "عدنان ولينا",
+    "episode_number": 13,
+    "url": "https://archive.org/download/14_20261129/13.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 14",
+    "series_name": "عدنان ولينا",
+    "episode_number": 14,
+    "url": "https://archive.org/download/14_20261129/14.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 15",
+    "series_name": "عدنان ولينا",
+    "episode_number": 15,
+    "url": "https://archive.org/download/14_20261129/15.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 16",
+    "series_name": "عدنان ولينا",
+    "episode_number": 16,
+    "url": "https://archive.org/download/14_20261129/16.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 17",
+    "series_name": "عدنان ولينا",
+    "episode_number": 17,
+    "url": "https://archive.org/download/14_20261129/17.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 18",
+    "series_name": "عدنان ولينا",
+    "episode_number": 18,
+    "url": "https://archive.org/download/14_20261129/18.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 19",
+    "series_name": "عدنان ولينا",
+    "episode_number": 19,
+    "url": "https://archive.org/download/14_20261129/19.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 20",
+    "series_name": "عدنان ولينا",
+    "episode_number": 20,
+    "url": "https://archive.org/download/14_20261129/20.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 21",
+    "series_name": "عدنان ولينا",
+    "episode_number": 21,
+    "url": "https://archive.org/download/14_20261129/21.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 22",
+    "series_name": "عدنان ولينا",
+    "episode_number": 22,
+    "url": "https://archive.org/download/14_20261129/22.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 23",
+    "series_name": "عدنان ولينا",
+    "episode_number": 23,
+    "url": "https://archive.org/download/14_20261129/23.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 24",
+    "series_name": "عدنان ولينا",
+    "episode_number": 24,
+    "url": "https://archive.org/download/14_20261129/24.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 25",
+    "series_name": "عدنان ولينا",
+    "episode_number": 25,
+    "url": "https://archive.org/download/14_20261129/25.ts",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "عدنان ولينا - الحلقة 26",
+    "series_name": "عدنان ولينا",
+    "episode_number": 26,
+    "url": "https://archive.org/download/14_20261129/26.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/fLGC1PRbuu61PMu686IcDvpYvfZ.jpg",
+    "group": "عدنان ولينا",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 1",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 1,
+    "url": "https://archive.org/download/51_20261129/1.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 2",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 2,
+    "url": "https://archive.org/download/51_20261129/2.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 3",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 3,
+    "url": "https://archive.org/download/51_20261129/3.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 4",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 4,
+    "url": "https://archive.org/download/51_20261129/4.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 5",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 5,
+    "url": "https://archive.org/download/51_20261129/5.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 6",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 6,
+    "url": "https://archive.org/download/51_20261129/6.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 7",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 7,
+    "url": "https://archive.org/download/51_20261129/7.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 8",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 8,
+    "url": "https://archive.org/download/51_20261129/8.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 9",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 9,
+    "url": "https://archive.org/download/51_20261129/9.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 10",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 10,
+    "url": "https://archive.org/download/51_20261129/10.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 11",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 11,
+    "url": "https://archive.org/download/51_20261129/11.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 12",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 12,
+    "url": "https://archive.org/download/51_20261129/12.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 13",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 13,
+    "url": "https://archive.org/download/51_20261129/13.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 14",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 14,
+    "url": "https://archive.org/download/51_20261129/14.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 15",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 15,
+    "url": "https://archive.org/download/51_20261129/15.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 16",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 16,
+    "url": "https://archive.org/download/51_20261129/16.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 17",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 17,
+    "url": "https://archive.org/download/51_20261129/17.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 18",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 18,
+    "url": "https://archive.org/download/51_20261129/18.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 19",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 19,
+    "url": "https://archive.org/download/51_20261129/19.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 20",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 20,
+    "url": "https://archive.org/download/51_20261129/20.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 21",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 21,
+    "url": "https://archive.org/download/51_20261129/21.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 22",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 22,
+    "url": "https://archive.org/download/51_20261129/22.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 23",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 23,
+    "url": "https://archive.org/download/51_20261129/23.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 24",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 24,
+    "url": "https://archive.org/download/51_20261129/24.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 25",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 25,
+    "url": "https://archive.org/download/51_20261129/25.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 26",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 26,
+    "url": "https://archive.org/download/51_20261129/26.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 27",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 27,
+    "url": "https://archive.org/download/51_20261129/27.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 28",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 28,
+    "url": "https://archive.org/download/51_20261129/28.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 29",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 29,
+    "url": "https://archive.org/download/51_20261129/29.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 30",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 30,
+    "url": "https://archive.org/download/51_20261129/30.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 31",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 31,
+    "url": "https://archive.org/download/51_20261129/31.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 32",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 32,
+    "url": "https://archive.org/download/51_20261129/32.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 33",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 33,
+    "url": "https://archive.org/download/51_20261129/33.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 34",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 34,
+    "url": "https://archive.org/download/51_20261129/34.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 35",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 35,
+    "url": "https://archive.org/download/51_20261129/35.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 36",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 36,
+    "url": "https://archive.org/download/51_20261129/36.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 37",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 37,
+    "url": "https://archive.org/download/51_20261129/37.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 38",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 38,
+    "url": "https://archive.org/download/51_20261129/38.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 39",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 39,
+    "url": "https://archive.org/download/51_20261129/39.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 40",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 40,
+    "url": "https://archive.org/download/51_20261129/40.ts",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 41",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 41,
+    "url": "https://archive.org/download/51_20261129/41.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 42",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 42,
+    "url": "https://archive.org/download/51_20261129/42.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 43",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 43,
+    "url": "https://archive.org/download/51_20261129/43.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 44",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 44,
+    "url": "https://archive.org/download/51_20261129/44.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 45",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 45,
+    "url": "https://archive.org/download/51_20261129/45.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 46",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 46,
+    "url": "https://archive.org/download/51_20261129/46.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 47",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 47,
+    "url": "https://archive.org/download/51_20261129/47.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 48",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 48,
+    "url": "https://archive.org/download/51_20261129/48.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 49",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 49,
+    "url": "https://archive.org/download/51_20261129/49.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 50",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 50,
+    "url": "https://archive.org/download/51_20261129/50.mp4",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
+    "episode_name": "مغامرات السندباد - الحلقة 51",
+    "series_name": "مغامرات السندباد",
+    "episode_number": 51,
+    "url": "https://archive.org/download/51_20261129/51.ts",
+    "logo": "https://image.tmdb.org/t/p/w1280/iyUUNIyPN9qyTsJIJQXmt8YQNUx.jpg",
+    "group": "مغامرات السندباد",
+    "genre": "مغامرة"
+  },
+  {
     "episode_name": "Record of Ragnarok SEASON 1 - الحلقة 1",
     "series_name": "Record of Ragnarok SEASON 1",
     "episode_number": 1,
