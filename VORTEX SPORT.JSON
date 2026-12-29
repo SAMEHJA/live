@@ -3,52 +3,148 @@
   "category": "Sports",
   "channels": [
     {
-      "channel_name": "BEIN SPORT 1 FHD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/tracks-v1a1/mono.ts.m3u8"
-    },
-    {
       "channel_name": "BEIN SPORT 1 HD",
-      "stream_url": "https://cp11.adabmedia.com/hls2/bein1.m3u8"
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359100.ts"
     },
     {
-      "channel_name": "BEIN SPORT 2 FHD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/tracks-v1a1/mono.ts.m3u8"
+      "channel_name": "BEIN SPORT 1 FHD",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359081.ts"
+    },
+    {
+      "channel_name": "BEIN SPORT 1 SD",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/194432.ts"
     },
     {
       "channel_name": "BEIN SPORT 2 HD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8"
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359101.ts"
+    },
+    {
+      "channel_name": "BEIN SPORT 2 FHD",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359082.ts"
+    },
+    {
+      "channel_name": "BEIN SPORT 2 SD",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/422331.ts"
     },
     {
       "channel_name": "BEIN SPORT 3 HD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8"
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359102.ts"
+    },
+    {
+      "channel_name": "BEIN SPORT 3 FHD",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359083.ts"
+    },
+    {
+      "channel_name": "BEIN SPORT 3 SD",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/546507.ts"
     },
     {
       "channel_name": "BEIN SPORT 4 HD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8"
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359103.ts"
     },
     {
-      "channel_name": "BEIN SPORT 5 FHD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/tracks-v1a1/mono.ts.m3u8"
+      "channel_name": "BEIN SPORT 4 SD",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/716559.ts"
+    },
+    {
+      "channel_name": "BEIN SPORT 4 FHD",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359084.ts"
     },
     {
       "channel_name": "BEIN SPORT 5 HD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/tracks-v1a1/mono.ts.m3u8"
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359104.ts"
     },
     {
-      "channel_name": "BEIN SPORT 6 FHD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/tracks-v1a1/mono.ts.m3u8"
+      "channel_name": "BEIN SPORT 5 FHD",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359087.ts"
+    },
+    {
+      "channel_name": "BEIN SPORT 5 SD",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/681664.ts"
     },
     {
       "channel_name": "BEIN SPORT 6 HD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8"
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359105.ts"
     },
     {
-      "channel_name": "BEIN SPORT 7 FHD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/tracks-v1a1/mono.ts.m3u8"
+      "channel_name": "BEIN SPORT 6 FHD",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359086.ts"
+    },
+    {
+      "channel_name": "BEIN SPORT 6 SD",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/521551.ts"
     },
     {
       "channel_name": "BEIN SPORT 7 HD",
-      "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8"
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359104.ts"
+    },
+    {
+      "channel_name": "BEIN SPORT 7 FHD",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/359085.ts"
+    },
+    {
+      "channel_name": "BEIN SPORT 7 SD",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/406524.ts"
+    },
+    {
+      "channel_name": "FAJER TV 1",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/1114.ts"
+    },
+    {
+      "channel_name": "FAJER TV 2",
+      "stream_url": "http://neodneoxqha.top:8080/live/1641765369612412/074832f7094e/52730.ts"
+    },
+    {
+      "channel_name": "FAJER TV 3",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/25370.ts"
+    },
+    {
+      "channel_name": "FAJER TV 4",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/1111.ts"
+    },
+    {
+      "channel_name": "FAJER TV 5",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/1110.ts"
+    },
+    {
+      "channel_name": "DAZN 1",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/707.ts"
+    },
+    {
+      "channel_name": "DAZN 2",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/706.ts"
+    },
+    {
+      "channel_name": "DAZN 3",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/705.ts"
+    },
+    {
+      "channel_name": "DAZN 4",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/704.ts"
+    },
+    {
+      "channel_name": "DAZN 5",
+      "stream_url": "http://tv.nv2.info:80/live/aos599086/oma422611/703.ts"
+    },
+    {
+      "channel_name": "CANAL +1",
+      "stream_url": "http://kjhgbz.com:80/live/D5FA0108DDF9/375E961BD969/1069960.ts"
+    },
+    {
+      "channel_name": "CANAL +2",
+      "stream_url": "http://kjhgbz.com:80/live/D5FA0108DDF9/375E961BD969/1069961.ts"
+    },
+    {
+      "channel_name": "CANAL +3",
+      "stream_url": "http://kjhgbz.com:80/live/D5FA0108DDF9/375E961BD969/1069962.ts"
+    },
+    {
+      "channel_name": "CANAL +4",
+      "stream_url": "http://kjhgbz.com:80/live/D5FA0108DDF9/375E961BD969/1069963.ts"
+    },
+    {
+      "channel_name": "CANAL +5",
+      "stream_url": "http://kjhgbz.com:80/live/D5FA0108DDF9/375E961BD969/1069964.ts"
     }
   ]
 }

@@ -3,8 +3,16 @@
   "category": "Live TV",
   "channels": [
     {
-     "channel_name": "عدنان ولينا",
-      "stream_url": "http://85.137.57.242:80/6590771499877914/8198837786139036/131969.ts"
+      "channel_name": "SPACETOON",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/25431.ts"
+    },
+    {
+      "channel_name": "JEEM",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/25425.ts"
+    },
+    {
+      "channel_name": "ROTANA KIDS",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/25408.ts"
     },
     {
       "channel_name": "KTV KIDS",
@@ -13,6 +21,10 @@
     {
       "channel_name": "KTV KIDS 2",
       "stream_url": "https://blc2cr.linkip.org/live/90069_.m3u8"
+    },
+    {
+      "channel_name": "5 KIDS",
+      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/1206421.ts"
     },
     {
       "channel_name": "BOX OFFICE KIDS",
@@ -27,12 +39,28 @@
       "stream_url": "http://tv.nv2.info/live/aos599086/oma422611/1913.ts"
     },
     {
-      "channel_name": "سبونج بوب",
-      "stream_url": "http://a.norzro.cfd/8667593288/2505245402/849362"
+      "channel_name": "عدنان ولينا",
+      "stream_url": "http://85.137.57.242:80/6590771499877914/8198837786139036/131969.ts"
     },
     {
-      "channel_name": "SPONGE BOB 2",
-      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/1006991.ts"
+      "channel_name": "DISNEY 1 (shofeg)",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/19487.ts"
+    },
+    {
+      "channel_name": "DISNEY 2 (shofeg)",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/19488.ts"
+    },
+    {
+      "channel_name": "DISNEY 3",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/19489.ts"
+    },
+    {
+      "channel_name": "DISNEY 4",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/19490.ts"
+    },
+    {
+      "channel_name": "DISNEY 5",
+      "stream_url": "http://shofeg.com:80/live/toto030/03037766/19492.ts"
     },
     {
       "channel_name": "DISNEY 1",
@@ -43,12 +71,16 @@
       "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/584383.ts"
     },
     {
-      "channel_name": "THE SMURFS",
-      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/1006993.ts"
+      "channel_name": "سبونج بوب",
+      "stream_url": "http://fredxtreamtv.com/live/1D6C67D5354701F/762F72DAD220AD3/1443839.ts"
     },
     {
-      "channel_name": "5 KIDS",
-      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/1206421.ts"
+      "channel_name": "SPONGE BOB 2",
+      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/1006991.ts"
+    },
+    {
+      "channel_name": "THE SMURFS",
+      "stream_url": "http://cp4.lion4.autos:80/live/557078bd/87fec55a/1006993.ts"
     }
   ]
 }
