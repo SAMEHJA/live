@@ -8,7 +8,11 @@
     },
     {
       "channel_name": "JEEM",
-      "stream_url": "http://shofeg.com:80/live/toto030/03037766/25425.ts"
+      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/562814.ts"
+      },
+    {
+      "channel_name": "MBC 3",
+      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/595438.ts"
     },
     {
       "channel_name": "ROTANA KIDS",
@@ -44,7 +48,7 @@
     },
     {
       "channel_name": "DISNEY 1 (shofeg)",
-      "stream_url": "http://shofeg.com:80/live/toto030/03037766/19487.ts"
+      "stream_url": "http://line.lion-star25.com:80/live/5d6a4865/2e5503ae/584384.ts"
     },
     {
       "channel_name": "DISNEY 2 (shofeg)",
