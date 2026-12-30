@@ -4,43 +4,19 @@
   "channels": [
     {
       "channel_name": "BEIN SPORT 1 HD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275028.ts"
-    },
-    {
-      "channel_name": "BEIN SPORT 1 FHD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275028.ts"
-    },
-    {
-      "channel_name": "BEIN SPORT 1 SD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275028.ts"
+      "stream_url": "http://amazontv.cx:80/live/pilatek104/V56CB3B/1023969.ts"
     },
     {
       "channel_name": "BEIN SPORT 2 HD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275026.ts"
-    },
-    {
-      "channel_name": "BEIN SPORT 2 FHD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275026.ts"
-    },
-    {
-      "channel_name": "BEIN SPORT 2 SD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275026.ts"
+      "stream_url": "http://amazontv.cx:80/live/pilatek104/V56CB3B/551242.ts"
     },
     {
       "channel_name": "BEIN SPORT 3 HD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275026.ts"
-    },
-    {
-      "channel_name": "BEIN SPORT 3 FHD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275024.ts"
-    },
-    {
-      "channel_name": "BEIN SPORT 3 SD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275024.ts"
+      "stream_url": "http://amazontv.cx:80/live/pilatek104/V56CB3B/986975.ts"
     },
     {
       "channel_name": "BEIN SPORT 4 HD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275025.ts"
+      "stream_url": "http://amazontv.cx:80/live/pilatek104/V56CB3B/986976.ts"
     },
     {
       "channel_name": "BEIN SPORT 4 SD",
@@ -52,7 +28,7 @@
     },
     {
       "channel_name": "BEIN SPORT 5 HD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275027.ts"
+      "stream_url": "http://amazontv.cx:80/live/pilatek104/V56CB3B/986977.ts"
     },
     {
       "channel_name": "BEIN SPORT 5 FHD",
@@ -64,7 +40,7 @@
     },
     {
       "channel_name": "BEIN SPORT 6 HD",
-      "stream_url": "http://cf-dana.com:8080/live/jamilxeido/jj976495/275021.ts"
+      "stream_url": "http://amazontv.cx:80/live/pilatek104/V56CB3B/986978.ts"
     },
     {
       "channel_name": "BEIN SPORT 6 FHD",
